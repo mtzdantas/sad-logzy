@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Gustavo",
+    "address": "Sericoia, Timbaubinha",
+    "location": {
+      "lat": -6.359103281139636,
+      "lng": -37.34267950057984
+    },
+    "id": "c7f43f32-0a23-408b-b36f-f21af1dde0f4"
+  },
+  {
+    "name": "Rosilda",
+    "address": "Rua Maria Brasileira",
+    "location": {
+      "lat": -6.378957075679119,
+      "lng": -37.34898269176484
+    },
+    "id": "f017c98a-979a-4c4c-b22f-77277ab0c8b8"
+  },
+  {
+    "name": "Fagner",
+    "address": "Do lado da Igreja",
+    "location": {
+      "lat": -6.381393430936748,
+      "lng": -37.35231131315232
+    },
+    "id": "7fd3587d-12e1-4a79-a760-2b05491e9901"
+  },
+  {
+    "name": "Maria",
+    "address": "Do lado do Bar de Lyon",
+    "location": {
+      "lat": -6.379874042255916,
+      "lng": -37.35196799050229
+    },
+    "id": "43ec6946-a185-41f8-ab9e-1c8e59eb906c"
+  },
+  {
+    "name": "Luis",
+    "address": "Ao lado do Hospital",
+    "location": {
+      "lat": -6.382107808618798,
+      "lng": -37.340187728405006
+    },
+    "id": "8a72338e-8ee4-4fd8-b7a7-25e4dcd9d82c"
+  },
+  {
+    "name": "Gabriel",
+    "address": "Casa de Gabriel",
+    "location": {
+      "lat": -6.3795168519821335,
+      "lng": -37.340713441371925
+    },
+    "id": "3d99d624-3ebd-4d63-aeeb-12b59f6e926f"
+  }
+]
